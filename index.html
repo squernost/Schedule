@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Расписание уроков — 9 класс</title>
+<style>
+  :root { --glass: rgba(255,255,255,0.10); --glass-strong: rgba(255,255,255,0.16); --border: rgba(255,255,255,0.22); --text: #fff; --muted: rgba(255,255,255,0.72); --accent: #ffd27a; --accent-soft: rgba(255,210,122,0.26); --radius: 22px; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { min-height: 100%; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; color: var(--text); background-color: #0b0b18; min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 24px 14px; -webkit-font-smoothing: antialiased; }
+  
+  /* Гифка вшита прямо в код (Base64) */
+  body::before { content: ""; position: fixed; inset: 0; z-index: -2; background-image: url("data:image/gif;base64,R0lGODlhoADgAPcAAAAAAAEBAQICAgQEBAUFBQYGBgcHBwgICAkJCQoKCgsLCwwMDA0NDQ4ODg8PDxAQEBERERISEhMTExQUFBUVFRYWFhcXFxgYGBkZGRoaGhsbGxwcHB0dHR4eHh8fHyAgICEhISIiIiMjIyQkJCUlJSYmJicnJygoKCkpKSoqKisrKywsLC0tLS4uLi8vLzAwMDExMTIyMjMzMzQ0NDU1NTY2Njc3Nzg4ODk5OTo6Ojs7Ozw8PD09PT4+Pj8/P0BAQEFBQUJCQkNDQ0REREVFRUZGRkdHR0hISElJSUpKSktLS0xMTE1NTU5OTk9PT1BQUFFRUVJSUlNTU1RUVFVVVVZWVldXV1hYWFlZWVpaWltbW1xcXF1dXV5eXl9fX2BgYGFhYWJiYmNjY2RkZGVlZWZmZmdnZ2hoaGlpaWpqamtra2xsbG1tbW5ubm9vb3BwcHFxcXJycnNzc3R0dHV1dXZ2dnd3d3h4eHl5eXp6ent7e3x8fH19fX5+fn9/f4CAgIGBgYKCgoODg4SEhIWFhYaGhoeHh4iIiImJiYqKiouLi4yMjI2NjY6Ojo+Pj5CQkJGRkZKSkpOTk5SUlJWVlZaWlpeXl5iYmJmZmZqampubm5ycnJ2dnZ6enp+fn6CgoKGhoaKioqOjo6SkpKWlpaampqenp6ioqKmpqaqqqqurq6ysrK2tra6urq+vr7CwsLGxsbKysrOzs7S0tLW1tba2tre3t7i4uLm5ubq6uru7u7y8vL29vb6+vr+/v8DAwMHBwcLCwsPDw8TExMXFxcbGxsfHx8jIyMnJycrKysvLy8zMzM3Nzc7Ozs/Pz9DQ0NHR0dLS0tPT09TU1NXV1dbW1tfX19jY2NnZ2dra2tvb29zc3N3d3d7e3t/f3+Dg4OHh4eLi4uPj4+Tk5OXl5ebm5ufn5+jo6Onp6erq6uvr6+zs7O3t7e7u7u/v7/Dw8PHx8fLy8vPz8/T09PX19fb29vf39/j4+Pn5+fr6+vv7+/z8/P39/f7+/v///ywAAAAAoADgAAAI/gABCBxIsKDBgwgTKlzIsKHDhxAjSpxIsaLFixgzatzIsaPHjyBDihxJsqTJkyhTqlzJsqXLlzBjypxJs6bNmzhz6tzJs6fPn0CDCh1KtKjRo0iTKl3KtKnTp1CjSp1KtarVq1izat3KtavXr2DDih1LtqzZs2jTql3Ltq3bt3Djyp1Lt67du3jz6t3Lt6/fv4ADCx5MuLDhw4gTK17MuLHjx5AjS55MubLly5gza97MubPnz6BDix5NurTp06hTq17NurXr17Bjy55Nu7bt27hz697Nu7fv38CDCx9OvLjx48iTK1/OvLnz59CjS59Ovbr169iza9/Ovbv37+DDi/8fT768+fPo06tfz769+/fw48ufT7++/fv48+vfz7+//38ABijggAQWaOCBCCao4IIMNujggxBGKOGEFFZo4YUYZqjhhhx26OGHIIYo4ogklmjiiSimqOKKLLbo4oswxijjjDTWaOONOOao44489ujjj0AGKeSQRBZp5JFIJqnkkkw26eSTUEYp5ZRUVmnllVhmqeWWXHbp5ZdghinmmGSWaeaZaKap5ppstunmm3DGKeecdNZp55145qnnnnz26eefgAYq6KCEFmrooYgmquiijDbq6KOQRirppJRWaumlmGaq6aacdurpp6CGKuqopJZq6qmopqrqqqy26uqrsMYq66y01mrrrbjmquuuvPbq66/ABivssMQWa+yxyCar7LLMNuvss9BGK+201FZr7bXYZqvtttx26+234IYr7rjklmvuueimq+667Lbr7rvwxivvvPTWa++9+Oar77789uvvvwAHLPDABBds8MEIJ6zwwgw37PDDEEcs8cQUV2zxxRhnrPHGHHfs8ccghyzyyCTXFBAAOw==") center/cover no-repeat fixed; }
+  
+  body::after { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(5,5,20,0.25), rgba(5,5,20,0.45)); pointer-events: none; }
+  .widget { width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: 14px; }
+  .glass { background: var(--glass); border: 1px solid var(--border); border-radius: var(--radius); backdrop-filter: blur(20px) saturate(150%); -webkit-backdrop-filter: blur(20px) saturate(150%); box-shadow: 0 10px 36px rgba(0,0,0,0.35); }
+  .header { padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; }
+  .date { font-size: 1.5rem; font-weight: 700; } .class-label { margin-top: 4px; font-size: 0.88rem; color: var(--muted); }
+  .clock { font-size: 1.8rem; font-weight: 300; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .card { padding: 18px 16px 16px; }
+  .card-head { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.14); margin-bottom: 12px; }
+  .day-title { font-size: 1.05rem; font-weight: 600; }
+  .badge { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--glass-strong); border: 1px solid var(--border); }
+  .status { margin-bottom: 12px; font-size: 0.9rem; color: var(--muted); } .status b { color: var(--text); }
+  .list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .lesson { position: relative; display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 16px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); overflow: hidden; }
+  .num { flex: 0 0 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; font-weight: 700; font-size: 0.95rem; background: rgba(255,255,255,0.16); }
+  .info { flex: 1; min-width: 0; }
+  .name { font-size: 1.02rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .time { margin-top: 2px; font-size: 0.84rem; color: var(--muted); }
+  .left { flex-shrink: 0; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+  .current { background: var(--accent-soft); border-color: rgba(255,210,122,0.75); }
+  .current .num { background: var(--accent); color: #2b1d00; }
+  .progress { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--accent); transition: width 1s linear; }
+  .past { opacity: 0.42; }
+  .break { margin: -2px 6px; font-size: 0.78rem; color: var(--muted); text-align: center; }
+  .break.now { color: var(--accent); font-weight: 600; }
+</style>
+</head>
+<body>
+<main class="widget">
+  <header class="header glass">
+    <div><div class="date" id="date">—</div><div class="class-label">Расписание · 9 класс</div></div>
+    <div class="clock" id="clock">--:--</div>
+  </header>
+  <section class="card glass">
+    <div class="card-head"><div class="day-title" id="dayTitle">—</div><div class="badge" id="badge">—</div></div>
+    <div class="status" id="status"></div>
+    <ul class="list" id="list"></ul>
+  </section>
+</main>
+<script>
+  const SWITCH_HOUR = 15, FIRST_LESSON = "08:15", LESSON_MIN = 40, BREAK_MIN = 5, LONG_BREAK_MIN = 10, LONG_BREAK_AFTER = 3;
+  const SCHEDULE = {
+    1: ["Разговоры о важном", "География", "Физика", "Физкультура", "Русский", "Литература", "Обществознание"],
+    2: ["Химия", "ОБЗР", "Вероятность и статистика", "История", "Английский", "Русский", "Алгебра"],
+    3: ["Физика", "Английский", "Биология", "Алгебра", "Геометрия", "Информатика", "Труд"],
+    4: ["Химия", "Физкультура", "Алгебра", "География", "Русский", "Литература"],
+    5: ["Литература", "Физика", "Геометрия", "Английский", "Биология", "История", "Физкультура"]
+  };
+  const DAYS = ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"];
+  const MONTHS = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
+  const DAY_MS = 86400000;
+  const pad = n => String(n).padStart(2, "0");
+  const fmtMin = m => `${pad(Math.floor(m/60))}:${pad(m%60)}`;
+  const fmtDate = d => `${DAYS[d.getDay()]}, ${d.getDate()} ${MONTHS[d.getMonth()]}`;
+
+  function calcTimes(count) {
+    const [h, m] = FIRST_LESSON.split(":").map(Number);
+    let start = h * 60 + m;
+    const times = [];
+    for (let i = 1; i <= count; i++) {
+      const end = start + LESSON_MIN;
+      const breakAfter = i === LONG_BREAK_AFTER ? LONG_BREAK_MIN : BREAK_MIN;
+      times.push({ start, end, breakAfter });
+      start = end + breakAfter;
+    }
+    return times;
+  }
+
+  function pickTargetDay(now) {
+    const isToday = now.getHours() < SWITCH_HOUR && SCHEDULE[now.getDay()];
+    if (isToday) return { date: now, isToday: true };
+    let d = new Date(now.getTime() + DAY_MS);
+    while (!SCHEDULE[d.getDay()]) d = new Date(d.getTime() + DAY_MS);
+    return { date: d, isToday: false };
+  }
+
+  function pluralMin(n) {
+    const n10 = n % 10, n100 = n % 100;
+    if (n10 === 1 && n100 !== 11) return "минута";
+    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "минуты";
+    return "минут";
+  }
+
+  function render() {
+    const now = new Date();
+    const minNow = now.getHours() * 60 + now.getMinutes() + now.getSeconds() / 60;
+    document.getElementById("date").textContent = fmtDate(now);
+    document.getElementById("clock").textContent = `${pad(now.getHours())}:${pad(now.getMinutes())}`;
+
+    const { date, isToday } = pickTargetDay(now);
+    const diffDays = Math.round((Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / DAY_MS);
+    document.getElementById("dayTitle").textContent = fmtDate(date);
+    document.getElementById("badge").textContent = diffDays === 0 ? "Сегодня" : diffDays === 1 ? "Завтра" : DAYS[date.getDay()];
+
+    const lessons = SCHEDULE[date.getDay()] || [];
+    const times = calcTimes(lessons.length);
+    const statusEl = document.getElementById("status");
+    const listEl = document.getElementById("list");
+    listEl.innerHTML = "";
+
+    if (!lessons.length) {
+      statusEl.textContent = "";
+      listEl.innerHTML = '<li class="empty">Уроков нет</li>';
+      return;
+    }
+
+    let statusText = !isToday ? `Начало уроков в <b>${FIRST_LESSON}</b>` : "";
+    if (isToday && minNow < times[0].start) {
+      const wait = Math.ceil(times[0].start - minNow);
+      statusText = `До первого урока <b>${wait} ${pluralMin(wait)}</b>`;
+    } else if (isToday && minNow >= times[times.length - 1].end) {
+      statusText = "Уроки на сегодня закончились";
+    }
+
+    lessons.forEach((subject, idx) => {
+      const t = times[idx];
+      const isCurrent = isToday && minNow >= t.start && minNow < t.end;
+      const isPast = isToday && minNow >= t.end;
+      if (isCurrent) {
+        const left = Math.ceil(t.end - minNow);
+        statusText = `Идёт ${idx + 1}-й урок · осталось <b>${left} ${pluralMin(left)}</b>`;
+      }
+
+      const li = document.createElement("li");
+      li.className = "lesson" + (isCurrent ? " current" : "") + (isPast ? " past" : "");
+      const pct = isCurrent ? Math.min(100, Math.max(0, ((minNow - t.start) / LESSON_MIN) * 100)) : 0;
+      const leftBadge = isCurrent ? `${Math.ceil(t.end - minNow)} мин` : "";
+
+      li.innerHTML = `
+        <div class="num">${idx + 1}</div>
+        <div class="info">
+          <div class="name"></div>
+          <div class="time">${fmtMin(t.start)} — ${fmtMin(t.end)}</div>
+        </div>
+        ${leftBadge ? `<div class="left">${leftBadge}</div>` : ""}
+        ${isCurrent ? `<div class="progress" style="width:${pct}%"></div>` : ""}
+      `;
+      li.querySelector(".name").textContent = subject;
+      listEl.appendChild(li);
+
+      if (idx < lessons.length - 1) {
+        const breakEnd = t.end + t.breakAfter;
+        const onBreak = isToday && minNow >= t.end && minNow < breakEnd;
+        if (onBreak) {
+          const left = Math.ceil(breakEnd - minNow);
+          statusText = `Перемена · до следующего урока <b>${left} ${pluralMin(left)}</b>`;
+        }
+        const br = document.createElement("li");
+        br.className = "break" + (onBreak ? " now" : "");
+        br.textContent = onBreak ? `Перемена (${t.breakAfter} мин)` : `Перемена · ${t.breakAfter} мин`;
+        listEl.appendChild(br);
+      }
+    });
+    statusEl.innerHTML = statusText;
+  }
+
+  render();
+  setInterval(render, 1000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') render(); });
+  window.addEventListener('focus', () => render());
+
+  if ('serviceWorker' in navigator) {
+    const swCode = `
+      const CACHE_NAME = 'schedule-cache-v9';
+      const ASSETS = ['/', '/index.html'];
+      self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))); });
+      self.addEventListener('fetch', (e) => { e.respondWith(caches.match(e.request).then((response) => response || fetch(e.request))); });
+    `;
+    const blob = new Blob([swCode], { type: 'application/javascript' });
+    const swUrl = URL.createObjectURL(blob);
+    navigator.serviceWorker.register(swUrl).catch(err => console.log('SW error:', err));
+  }
+</script>
+</body>
+</html>
