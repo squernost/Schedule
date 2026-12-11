@@ -10,7 +10,6 @@
   html, body { min-height: 100%; }
   body { font-family: "Segoe UI", system-ui, sans-serif; color: var(--text); background-color: #0b0b18; min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 24px 14px; -webkit-font-smoothing: antialiased; }
   
-  /* ИЗМЕНЕНО: теперь ссылка на локальный файл bg.gif */
   body::before { content: ""; position: fixed; inset: 0; z-index: -2; background-image: url("bg.gif"); background-size: cover; background-position: center; background-repeat: no-repeat; }
   
   body::after { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(5,5,20,0.25), rgba(5,5,20,0.45)); pointer-events: none; }
@@ -52,8 +51,8 @@
   </section>
 </main>
 <script>
-  // Время 08:15, уроки по 40 минут
-  const SWITCH_HOUR = 15, FIRST_LESSON = "08:15", LESSON_MIN = 40, BREAK_MIN = 5, LONG_BREAK_MIN = 10, LONG_BREAK_AFTER = 3;
+  // НАСТРОЙКИ: 08:15, урок 40 мин, обычная перемена 10 мин, длинная 20 мин после 2-го урока
+  const SWITCH_HOUR = 15, FIRST_LESSON = "08:15", LESSON_MIN = 40, BREAK_MIN = 10, LONG_BREAK_MIN = 20, LONG_BREAK_AFTER = 2;
   const SCHEDULE = {
     1: ["Разговоры о важном", "География", "Физика", "Физкультура", "Русский", "Литература", "Обществознание"],
     2: ["Химия", "ОБЗР", "Вероятность и статистика", "История", "Английский", "Русский", "Алгебра"],
